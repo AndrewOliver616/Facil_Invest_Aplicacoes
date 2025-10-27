@@ -20,3 +20,11 @@ Projeto de desenvolvimento de planilha de acompanhamento de investimentos.
 -  Este é um projeto acadêmico com foco na prática dos conhecimentos aferidos durante o curso de Excel Módulo I.
 
 - Através deste curso foi possível desenvolver as habilidades de pensamento analítico, análise de dados e Storytelling de dados.
+
+
+## Referência
+
+ - Curso de Excel com uso de inteligência artificial da DIO.
+
+ - Professor responsável: "Filipão"
+
