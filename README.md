@@ -26,5 +26,5 @@ Projeto de desenvolvimento de planilha de acompanhamento de investimentos.
 
  - Curso de Excel com uso de inteligência artificial da DIO.
 
- - Professor responsável: "Filipão"
+ - Professor responsável: "Felipão"
 
